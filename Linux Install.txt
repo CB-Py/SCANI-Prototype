@@ -1,0 +1,17 @@
+How to Install on Linux
+sudo apt update
+sudo apt install nmap python3-tk python3-venv python-pip
+
+python3 -m venv venv
+source venv/bin/activate
+
+pip install customtkinter python-nmap google-genai openai python-dotenv
+
+incase of error with .env file:
+mv env .env
+To run the program:
+source venv/bin/activate
+python3 Updated-GUI.py
+
+comment out gemini code for linux if it doesnt respond
+
